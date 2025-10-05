@@ -1,0 +1,71 @@
+{
+	"hero": {
+		"title": "Grow Your Business with Us",
+		"subtitle": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel sapien vitae turpis tempus porta.",
+		"buttons": [
+			{ "text": "Get Started", "href": "#contact", "type": "primary" },
+			{ "text": "Learn More", "href": "#about", "type": "secondary" }
+		]
+	},
+
+	"features": [
+		{
+			"icon": "⚡",
+			"title": "Fast & Reliable",
+			"desc": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+		},
+		{
+			"icon": "🎨",
+			"title": "Modern Design",
+			"desc": "Curabitur non nulla sit amet nisl tempus."
+		},
+		{
+			"icon": "💬",
+			"title": "Great Support",
+			"desc": "Sed porttitor lectus nibh. Proin eget tortor risus."
+		}
+	],
+
+	"about": {
+		"title": "Who We Are",
+		"paragraphs": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.",
+			"Sed porttitor lectus nibh. Proin eget tortor risus. Nulla quis lorem ut libero malesuada feugiat."
+		],
+		"button": { "text": "Work With Us", "href": "#contact" },
+		"image": "https://via.placeholder.com/600x400"
+	},
+
+	"testimonials": [
+		{
+			"quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"name": "Client 1",
+			"role": "CEO, Company 1"
+		},
+		{
+			"quote": "Integer posuere erat a ante.",
+			"name": "Client 2",
+			"role": "CTO, Company 2"
+		},
+		{
+			"quote": "Sed porttitor lectus nibh. Proin eget tortor risus.",
+			"name": "Client 3",
+			"role": "Manager, Company 3"
+		}
+	],
+
+	"cta": {
+		"title": "Let’s Build Something Amazing",
+		"subtitle": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sollicitudin molestie malesuada.",
+		"button": "Contact Us"
+	},
+
+	"footer": {
+		"copyright": "© 2025 Lorem Ipsum Business",
+		"socials": [
+			{ "name": "Facebook", "href": "#" },
+			{ "name": "Twitter", "href": "#" },
+			{ "name": "LinkedIn", "href": "#" }
+		]
+	}
+}
